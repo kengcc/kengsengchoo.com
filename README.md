@@ -10,7 +10,7 @@ The website contains the 31 published WordPress articles plus fourteen sourced e
 
 ## Hosting
 
-The public artist source repository is [Keng Seng Choo Artist](https://github.com/kengcc/Keng-Seng-Choo-Artist). The existing [live website](https://kengsengchoo.com/) is deployed from `kengcc/kengsengchoo.com`; keep both repositories in sync when publishing. The workflow builds and validates both copies, and deploys only from the hosting repository at the custom domain.
+The canonical source repository is [kengsengchoo.com](https://github.com/kengcc/kengsengchoo.com), which builds, validates and publishes the [live website](https://kengsengchoo.com/). Publish only to this repository (`origin main`). The older `Keng-Seng-Choo-Artist` repository is an inactive historical copy; its duplicate publishing workflow is disabled and it should no longer receive mirrored updates.
 
 The GitHub Actions workflow builds and publishes the `main` branch through GitHub Pages. Set the repository's Pages source to GitHub Actions. The production address is `https://kengsengchoo.com/`.
 

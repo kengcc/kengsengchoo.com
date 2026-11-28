@@ -28,7 +28,7 @@ The migration workspace supplies extra privacy/provenance checks when available.
 
 Only the site source and explicitly selected public media belong in the website repository. Keep backups, migration records, source photographs, private drafts and excluded artwork outside it. Build output lives in `dist/` and can be hosted by GitHub Pages or Cloudflare Pages.
 
-Version each approved change in Git. The deployment workflow publishes the selected branch; revert a content commit and redeploy to restore an earlier version. Recheck the website after deployment, including an article, an artwork image and an old URL.
+Version each approved change in Git and push only to `origin main` (`kengcc/kengsengchoo.com`). Do not mirror to the former `Keng-Seng-Choo-Artist` repository; its duplicate workflow is disabled. The deployment workflow publishes the selected branch; revert a content commit and redeploy to restore an earlier version. Recheck the website after deployment, including an article, an artwork image and an old URL.
 
 The original VIP gallery could not be matched and is omitted. The recovered personal collection remains excluded. Add only artwork referenced in WordPress content or subsequently selected explicitly by the owner. Keep the public contact page limited to email and Facebook.
 
