@@ -14,6 +14,6 @@ archived: true
 
 ## Contact details 联系方式
 
-[keng.seng.choo@gmail.com](mailto:keng.seng.choo@gmail.com)
+[keng.seng.choo@gmail.com](mailto:keng.seng.choo@gmail.com?subject=%5Bkengsengchoo.com%5D%20Website%20inquiry)
 
 [Facebook — sengchoo.keng](https://www.facebook.com/sengchoo.keng)
