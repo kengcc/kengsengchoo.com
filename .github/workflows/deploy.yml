@@ -26,7 +26,7 @@ jobs:
       - name: Build the static website
         uses: withastro/action@v6
         with:
-          node-version: 24
+          node-version: '24.24.0'
       - name: Check links and content
         run: npm run validate && npm run validate:seo && npm run validate:references
   deploy:
